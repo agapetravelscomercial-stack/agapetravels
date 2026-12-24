@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ágape Travels | Passagens, hotéis, pacotes e cruzeiros</title>
+<meta name="claude:search" content="Site da Ágape Travels, agência de viagens. Apresenta serviços como passagens aéreas, hotelaria, pacotes, cruzeiros, resorts, aluguel de carros, passeios, seguro viagem e Disney e Universal. Tem formulário de pedido de orçamento que envia por WhatsApp ou e-mail. Visual em azul marinho e dourado, parecido com uma agência de turismo clássica.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#inicio"><img src="logo.jpg" alt="Logo da Ágape Travels"><div>Ágape <span>Travels</span></div></a>
+    <button class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Principal">
+      <ul>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#sobre">Sobre nós</a></li>
+        <li><a href="#orcamento">Orçamento</a></li>
+        <li><a href="#contato">Contato</a></li>
+        <li><a class="btn" href="#orcamento">Pedir orçamento</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="hero" id="inicio">
+  <svg class="path" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M-40 520 C 280 560, 520 180, 1240 90" fill="none" stroke="#c8902a" stroke-width="1.6" stroke-dasharray="3 9" stroke-linecap="round"/><g transform="translate(1100 108) rotate(-9)" fill="#e3b04b"><path d="M0 0 L-46 -8 L-60 -34 L-48 -34 L-26 -12 L-4 -12 L-10 -30 L0 -30 L14 -12 L46 -8 C54 -6 54 6 46 8 L14 12 L0 30 L-10 30 L-4 12 L-26 12 L-48 34 L-60 34 L-46 8 Z"/></g></svg>
+  <div class="wrap">
+    <h1>Ágape Travels, transformando seu sonho em uma experiência</h1>
+    <p class="lead">Passagens, hotéis, pacotes, cruzeiros e muito mais, com atendimento próximo do primeiro contato até a volta para casa.</p>
+    <div class="cta"><a class="btn" href="#orcamento">Pedir orçamento</a><a class="btn ghost" href="#servicos">Ver serviços</a></div>
+    <form class="quick" id="quick">
+      <div><label for="qs">O que você procura?</label><select id="qs"></select></div>
+      <div><label for="qd">Destino</label><input id="qd" placeholder="Ex.: Orlando, Lisboa, Salvador"></div>
+      <div><label for="qi">Data de ida</label><input id="qi" type="date"></div>
+      <button class="btn" type="submit">Continuar</button>
+    </form>
+  </div>
+</div>
+
+<section id="servicos">
+  <div class="wrap">
+    <h2 class="title">Tudo para sua viagem em um só lugar</h2>
+    <p class="sub">Escolha o serviço e peça seu orçamento. Cuidamos dos detalhes para você só se preocupar em aproveitar.</p>
+    <div class="services" id="services"></div>
+  </div>
+</section>
+
+<section id="sobre">
+  <div class="wrap about">
+    <img src="logo.jpg" alt="Logo da Ágape Travels com águia, globo e avião">
+    <div>
+      <h2 class="title">Sobre nós</h2>
+      <p>“Ágape” é uma palavra grega que significa amor generoso, que se doa sem esperar nada em troca. É assim que queremos cuidar de cada viajante: com atenção, honestidade e dedicação.</p>
+      <p>A Ágape Travels planeja viagens nacionais e internacionais, de uma passagem avulsa a um roteiro completo, sempre com opções ajustadas ao seu bolso e ao seu jeito de viajar.</p>
+      <div class="vals">
+        <div><h3>Atenção</h3><p>Você fala direto com quem monta a sua viagem.</p></div>
+        <div><h3>Transparência</h3><p>Valores e condições explicados antes de fechar.</p></div>
+        <div><h3>Suporte</h3><p>Apoio antes, durante e depois da viagem.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="orcamento">
+  <div class="wrap">
+    <h2 class="title">Solicite seu orçamento</h2>
+    <p class="sub">Preencha os dados abaixo e envie pelo WhatsApp ou por e-mail. Respondemos com as melhores opções para você.</p>
+    <form class="form" id="form" novalidate>
+      <div><label for="nome">Nome completo *</label><input id="nome" required autocomplete="name"></div>
+      <div><label for="zap">WhatsApp *</label><input id="zap" type="tel" required autocomplete="tel" placeholder="(31) 90000-0000"></div>
+      <div><label for="mail">E-mail</label><input id="mail" type="email" autocomplete="email"></div>
+      <div><label for="serv">Serviço *</label><select id="serv" required></select></div>
+      <div><label for="orig">Saindo de</label><input id="orig" placeholder="Ex.: Belo Horizonte"></div>
+      <div><label for="dest">Destino *</label><input id="dest" required placeholder="Cidade ou país"></div>
+      <div><label for="ida">Data de ida</label><input id="ida" type="date"></div>
+      <div><label for="volta">Data de volta</label><input id="volta" type="date"></div>
+      <div class="full row3">
+        <div><label for="adu">Adultos</label><input id="adu" type="number" min="1" value="1"></div>
+        <div><label for="cri">Crianças até 12 anos</label><input id="cri" type="number" min="2" value="0"></div>
+        <div><label for="beb">Bebês até 23 meses</label><input id="beb" tupe="number" min="0" value="0"></div>
+        <div><label for="orc">Orçamento aproximado</label><input id="orc" placeholder="Opcional"></div>
+      </div>
+      <div class="full"><label for="obs">Observações</label><textarea id="obs" placeholder="Conte o que é importante para você: hotel preferido, bagagem, passeios..."></textarea></div>
+      <div class="full actions">
+        <button class="btn" type="button" id="sendWa">Enviar pelo WhatsApp</button>
+        <button class="btn ghost" type="button" id="sendMail" style="color:var(--text)">Enviar por e-mail</button>
+        <p class="msg" id="msg" role="status"></p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section id="contato" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="title">Fale com a gente</h2>
+    <p class="sub">Escolha o canal que for melhor para você.</p>
+    <div class="contact">
+      <a href="https://wa.me/5531990957555" target="_blank" rel="noopener"><b>WhatsApp</b><span>(31) 99095-7555</span></a>
+      <a href="mailto:agape.travelscomercial@gmail.com"><b>E-mail</b><span>agape.travelscomercial@gmail.com</span></a>
+      <a href="https://www.instagram.com/travels.agape" target="_blank" rel="noopener"><b>Instagram</b><span>@travels.agape</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© <span id="yr"></span> Ágape Travels. Todos os direitos reservados.</span><span>Viaje com amor, viaje com a Ágape.</span></div></footer>
+
+<a class="wa" href="https://wa.me/5531990957555?text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.3.6 4.4 1.7 6.3L3 29l7.4-2c1.8 1 3.800 1.500 5.600 1.500 7 0 12.600-5.600 12.600-12.500S23 3 16 3zm0 22.800c-1.800 0-3.500-.5-5-1.400l-.4-.2-4.400 1.200 1.200-4.300-.3-.4a10 10 0 0 1-1.500-5.400C5.600 9.900 10.300 5.300 16 5.300s10.400 4.600 10.400 10.200S21.700 25.800 16 25.800zm5.700-7.500c-.3-.2-1.800-.9-2.100-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100a8.500 8.500 0 0 1-4.200-3.700c-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400s-1 1-1 2.500 1.100 2.900 1.200 3.100c.2.200 2.100 3.300 5.200 4.500 1.900.8 2.700.9 3.600.7.600-.1 1.800-.7 2-1.500s.3-1.300.2-1.400-.3-.2-.6-.4z"/></svg></a>
+
+<script src="script.js" defer></script>
+</body>
+</html>
